@@ -4,7 +4,6 @@
 #include <atomic>
 #include <fstream>
 #include <iostream>
-#include <mutex>
 #include <string>
 #include <vector>
 
@@ -21,7 +20,7 @@ struct ServerConfig {
 
 static std::atomic<bool> g_stop{false};
 static SOCKET g_listen_sock = INVALID_SOCKET;
-static std::mutex g_log_mutex;
+static CRITICAL_SECTION g_log_cs;
 static std::ofstream g_log_file;
 static bool g_verbose = false;
 static LARGE_INTEGER g_qpc_freq;
@@ -34,7 +33,7 @@ static std::atomic<uint64_t> g_total_bytes_tx{0};
 static std::atomic<uint32_t> g_next_conn_id{1};
 
 static void log_event(const std::string& line) {
-    std::lock_guard<std::mutex> lock(g_log_mutex);
+    EnterCriticalSection(&g_log_cs);
     std::string full = "[" + current_timestamp() + "] SERVER " + line;
     if (g_verbose) {
         std::cout << full << "\n";
@@ -44,6 +43,7 @@ static void log_event(const std::string& line) {
         g_log_file << full << "\n";
         g_log_file.flush();
     }
+    LeaveCriticalSection(&g_log_cs);
 }
 
 static BOOL WINAPI console_ctrl_handler(DWORD ctrl_type) {
@@ -286,6 +286,7 @@ int main(int argc, char* argv[]) {
         g_log_file.open(cfg.log_path, std::ios::out | std::ios::trunc);
     }
 
+    InitializeCriticalSection(&g_log_cs);
     QueryPerformanceFrequency(&g_qpc_freq);
     SetConsoleCtrlHandler(console_ctrl_handler, TRUE);
 
@@ -415,6 +416,7 @@ int main(int argc, char* argv[]) {
               " bytesTx=" + std::to_string(g_total_bytes_tx.load()));
 
     if (g_log_file.is_open()) g_log_file.close();
+    DeleteCriticalSection(&g_log_cs);
     WSACleanup();
     return 0;
 }

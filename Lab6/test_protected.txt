@@ -1,3 +1,10 @@
 === Protected Process Access Handling Test ===
 [PROTECTED] PID=0 ([System Process]) -> OpenProcess() failed: code=87 (The parameter is incorrect.)
-Protected test result: total=5 accessible=4 denied/protected=1 (handled gracefully without crashes)
+[PROTECTED] PID=4 (System) -> OpenProcess() failed: code=5 (Access is denied.)
+[PROTECTED] PID=236 (Secure System) -> OpenProcess() failed: code=5 (Access is denied.)
+[PROTECTED] PID=280 (Registry) -> OpenProcess() failed: code=5 (Access is denied.)
+[PROTECTED] PID=912 (smss.exe) -> OpenProcess() failed: code=5 (Access is denied.)
+[PROTECTED] PID=1552 (csrss.exe) -> OpenProcess() failed: code=5 (Access is denied.)
+[PROTECTED] PID=1768 (wininit.exe) -> OpenProcess() failed: code=5 (Access is denied.)
+[PROTECTED] PID=1888 (services.exe) -> OpenProcess() failed: code=5 (Access is denied.)
+Protected test result: total=304 accessible=154 denied/protected=150 (handled gracefully without crashes)

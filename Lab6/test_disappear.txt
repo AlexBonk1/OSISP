@@ -1,2 +1,2 @@
-[INFO] Sample 5: Process PID=4052 disappeared (exited) during monitoring.
-WatchSummary Config=disappear_test Run=1 PID=4052 Samples=4 AvgThreads=5.000 AvgWsMB=20.113 PeakWsMB=20.113 DeltaCpuMs=218.750 AvgQueryMs=0.687 Exited=YES
+[INFO] Sample 5: Process PID=10736 disappeared (exited) during monitoring.
+WatchSummary Config=disappear_test Run=1 PID=10736 Samples=4 AvgThreads=4.000 AvgWsMB=19.898 PeakWsMB=19.898 DeltaCpuMs=281.250 AvgQueryMs=12.621 Exited=YES

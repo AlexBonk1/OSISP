@@ -1,2 +1,9 @@
-[13:11:53.780] SNAPSHOT_ENUM status=OK total=5 accessible=4 denied=1 timeMs=0.528800
-[13:11:53.819] OPEN_PROCESS pid=0 exe=[System Process] status=ERROR err=87
+[17:27:44.490] SNAPSHOT_ENUM status=OK total=304 accessible=154 denied=150 timeMs=15.561000
+[17:27:44.491] OPEN_PROCESS pid=0 exe=[System Process] status=ERROR err=87
+[17:27:44.491] OPEN_PROCESS pid=4 exe=System status=ERROR err=5
+[17:27:44.491] OPEN_PROCESS pid=236 exe=Secure System status=ERROR err=5
+[17:27:44.491] OPEN_PROCESS pid=280 exe=Registry status=ERROR err=5
+[17:27:44.491] OPEN_PROCESS pid=912 exe=smss.exe status=ERROR err=5
+[17:27:44.491] OPEN_PROCESS pid=1552 exe=csrss.exe status=ERROR err=5
+[17:27:44.491] OPEN_PROCESS pid=1768 exe=wininit.exe status=ERROR err=5
+[17:27:44.491] OPEN_PROCESS pid=1888 exe=services.exe status=ERROR err=5
