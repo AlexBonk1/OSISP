@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390">
+<style>
+  text { font-family: "Times New Roman", serif; fill: #1a1a1a; }
+  .title { font-size: 15px; font-weight: bold; }
+  .axis { font-size: 13px; }
+  .tick { font-size: 12px; }
+  .val { font-size: 12px; font-weight: bold; }
+  .leg { font-size: 12px; }
+</style>
+<rect width="760" height="390" fill="#ffffff"/>
+<defs>
+  <marker id="arr" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#333333"/></marker>
+</defs>
+<text x="380.0" y="26" text-anchor="middle" class="title">Архитектура утилиты мониторинга ресурсов процессов (procmon.exe)</text>
+<rect x="255" y="44" width="250" height="56" rx="6" fill="#DCE6F2" stroke="#2F5597" stroke-width="1.5"/>
+<text x="380.0" y="64" text-anchor="middle" class="val">Точка входа (CLI-контроллер)</text>
+<text x="380.0" y="80" text-anchor="middle" class="tick">Разбор --list / --watch-pid / --test-protected</text>
+<text x="380.0" y="95" text-anchor="middle" class="tick">Инициализация журнала и CSV</text>
+<rect x="30" y="138" width="210" height="74" rx="6" fill="#E2EFDA" stroke="#385723" stroke-width="1.5"/>
+<text x="135.0" y="158" text-anchor="middle" class="val">Сбор системных сведений</text>
+<text x="135.0" y="174" text-anchor="middle" class="tick">GetNativeSystemInfo()</text>
+<text x="135.0" y="189" text-anchor="middle" class="tick">GlobalMemoryStatusEx()</text>
+<text x="135.0" y="204" text-anchor="middle" class="tick">GetTickCount64()</text>
+<rect x="275" y="138" width="210" height="74" rx="6" fill="#FFF2CC" stroke="#BF9000" stroke-width="1.5"/>
+<text x="380.0" y="158" text-anchor="middle" class="val">Снимок процессов (Toolhelp32)</text>
+<text x="380.0" y="174" text-anchor="middle" class="tick">CreateToolhelp32Snapshot()</text>
+<text x="380.0" y="189" text-anchor="middle" class="tick">Process32First() / Next()</text>
+<text x="380.0" y="204" text-anchor="middle" class="tick">PID, имя, cntThreads</text>
+<rect x="520" y="138" width="210" height="74" rx="6" fill="#FCE4D6" stroke="#C55A11" stroke-width="1.5"/>
+<text x="625.0" y="158" text-anchor="middle" class="val">Метрики процесса (PSAPI)</text>
+<text x="625.0" y="174" text-anchor="middle" class="tick">OpenProcess() + проверка прав</text>
+<text x="625.0" y="189" text-anchor="middle" class="tick">GetProcessMemoryInfo()</text>
+<text x="625.0" y="204" text-anchor="middle" class="tick">GetProcessTimes() + ExitCode</text>
+<rect x="110" y="260" width="240" height="72" rx="6" fill="#EDEDED" stroke="#595959" stroke-width="1.5"/>
+<text x="230.0" y="280" text-anchor="middle" class="val">Периодический наблюдатель</text>
+<text x="230.0" y="296" text-anchor="middle" class="tick">Цикл опроса с интервалом T</text>
+<text x="230.0" y="311" text-anchor="middle" class="tick">Замер QPC, расчёт delta CPU</text>
+<text x="230.0" y="326" text-anchor="middle" class="tick">Детекция завершения процесса</text>
+<rect x="410" y="260" width="240" height="72" rx="6" fill="#E8F4FD" stroke="#2F5597" stroke-width="1.5"/>
+<text x="530.0" y="280" text-anchor="middle" class="val">Обработка ошибок и вывод</text>
+<text x="530.0" y="296" text-anchor="middle" class="tick">FormatMessageA / GetLastError()</text>
+<text x="530.0" y="311" text-anchor="middle" class="tick">Изоляция ERROR_ACCESS_DENIED</text>
+<text x="530.0" y="326" text-anchor="middle" class="tick">Таблица, журнал, экспорт CSV</text>
+<line x1="320" y1="100" x2="135" y2="138" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="380" y1="100" x2="380" y2="138" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="440" y1="100" x2="625" y2="138" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="350" y1="212" x2="250" y2="260" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="580" y1="212" x2="330" y2="260" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="625" y1="212" x2="550" y2="260" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+<line x1="350" y1="296" x2="410" y2="296" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+</svg>

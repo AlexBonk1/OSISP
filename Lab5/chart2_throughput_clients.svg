@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="410" viewBox="0 0 820 410">
+<style>
+  text { font-family: "Times New Roman", serif; fill: #1a1a1a; }
+  .title { font-size: 15px; font-weight: bold; }
+  .axis { font-size: 13px; }
+  .tick { font-size: 12px; }
+  .val { font-size: 12px; font-weight: bold; }
+  .leg { font-size: 12px; }
+</style>
+<rect width="820" height="410" fill="#ffffff"/>
+<text x="225.0" y="39" text-anchor="middle" class="title">Пропускная способность (1 клиент)</text>
+<line x1="70" y1="340.0" x2="380" y2="340.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="62" y="344.0" text-anchor="end" class="tick">0.0</text>
+<line x1="70" y1="283.0" x2="380" y2="283.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="62" y="287.0" text-anchor="end" class="tick">17.2</text>
+<line x1="70" y1="226.0" x2="380" y2="226.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="62" y="230.0" text-anchor="end" class="tick">34.5</text>
+<line x1="70" y1="169.0" x2="380" y2="169.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="62" y="173.0" text-anchor="end" class="tick">51.7</text>
+<line x1="70" y1="112.0" x2="380" y2="112.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="62" y="116.0" text-anchor="end" class="tick">68.9</text>
+<line x1="70" y1="55.0" x2="380" y2="55.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="62" y="59.0" text-anchor="end" class="tick">86.1</text>
+<line x1="70" y1="55" x2="70" y2="340" stroke="#333" stroke-width="1.3"/>
+<line x1="70" y1="340" x2="380" y2="340" stroke="#333" stroke-width="1.3"/>
+<text x="225.0" y="386" text-anchor="middle" class="axis">Размер массива, элементов</text>
+<text x="22" y="197.5" text-anchor="middle" class="axis" transform="rotate(-90 22 197.5)">Пропускная способность, МБ/с</text>
+<rect x="90.7" y="327.1" width="62" height="12.9" fill="#4C72B0"/>
+<text x="121.7" y="320.1" text-anchor="middle" class="val">3.9</text>
+<text x="121.7" y="360" text-anchor="middle" class="tick">N = 100</text>
+<rect x="194.0" y="232.6" width="62" height="107.4" fill="#55A868"/>
+<text x="225.0" y="225.6" text-anchor="middle" class="val">32.5</text>
+<text x="225.0" y="360" text-anchor="middle" class="tick">N = 1000</text>
+<rect x="297.3" y="106.4" width="62" height="233.6" fill="#8172B3"/>
+<text x="328.3" y="99.4" text-anchor="middle" class="val">70.6</text>
+<text x="328.3" y="360" text-anchor="middle" class="tick">N = 5000</text>
+<text x="635.0" y="39" text-anchor="middle" class="title">Масштабирование (N = 5000)</text>
+<line x1="480" y1="340.0" x2="790" y2="340.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="472" y="344.0" text-anchor="end" class="tick">0.0</text>
+<line x1="480" y1="283.0" x2="790" y2="283.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="472" y="287.0" text-anchor="end" class="tick">0.1</text>
+<line x1="480" y1="226.0" x2="790" y2="226.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="472" y="230.0" text-anchor="end" class="tick">0.3</text>
+<line x1="480" y1="169.0" x2="790" y2="169.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="472" y="173.0" text-anchor="end" class="tick">0.4</text>
+<line x1="480" y1="112.0" x2="790" y2="112.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="472" y="116.0" text-anchor="end" class="tick">0.6</text>
+<line x1="480" y1="55.0" x2="790" y2="55.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="472" y="59.0" text-anchor="end" class="tick">0.7</text>
+<line x1="480" y1="55" x2="480" y2="340" stroke="#333" stroke-width="1.3"/>
+<line x1="480" y1="340" x2="790" y2="340" stroke="#333" stroke-width="1.3"/>
+<text x="635.0" y="386" text-anchor="middle" class="axis">Число одновременных клиентов</text>
+<text x="432" y="197.5" text-anchor="middle" class="axis" transform="rotate(-90 432 197.5)">Средний RTT запроса, мс</text>
+<rect x="500.7" y="120.3" width="62" height="219.7" fill="#4C72B0"/>
+<text x="531.7" y="113.3" text-anchor="middle" class="val">0.561</text>
+<text x="531.7" y="360" text-anchor="middle" class="tick">1 кл.</text>
+<rect x="604.0" y="121.8" width="62" height="218.2" fill="#55A868"/>
+<text x="635.0" y="114.8" text-anchor="middle" class="val">0.557</text>
+<text x="635.0" y="360" text-anchor="middle" class="tick">3 кл.</text>
+<rect x="707.3" y="106.4" width="62" height="233.6" fill="#C44E52"/>
+<text x="738.3" y="99.4" text-anchor="middle" class="val">0.596</text>
+<text x="738.3" y="360" text-anchor="middle" class="tick">5 кл.</text>
+</svg>

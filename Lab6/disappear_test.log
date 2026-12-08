@@ -1,0 +1,7 @@
+[13:11:54.151] WATCH_START pid=4052 intervalMs=250 samples=10
+[13:11:54.152] WATCH_SAMPLE pid=4052 sample=1 threads=5 wsMB=20.113281 cpuMs=62.500000 queryMs=0.798700
+[13:11:54.412] WATCH_SAMPLE pid=4052 sample=2 threads=5 wsMB=20.113281 cpuMs=125.000000 queryMs=0.530900
+[13:11:54.663] WATCH_SAMPLE pid=4052 sample=3 threads=5 wsMB=20.113281 cpuMs=187.500000 queryMs=0.527400
+[13:11:54.929] WATCH_SAMPLE pid=4052 sample=4 threads=5 wsMB=20.113281 cpuMs=281.250000 queryMs=0.889000
+[13:11:55.194] WATCH_EXITED pid=4052 sample=5 reason=NOT_IN_SNAPSHOT
+[13:11:55.194] WATCH_END pid=4052 collected=4 exited=YES

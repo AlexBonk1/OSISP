@@ -1,0 +1,8 @@
+=== Protocol Error & Edge-Case Tests ===
+[PASS] Unknown command (type=99) -> status=ERR_UNKNOWN_TYPE msg="Unknown message type: 99"
+[PASS] Unsupported version (v=2) -> status=ERR_INVALID_VERSION msg="Unsupported protocol version: 2"
+[PASS] Array too large (N=5001) -> status=ERR_ARRAY_TOO_LARGE msg="Array exceeds max limit (5000): 5001"
+[PASS] Empty array (N=0) -> status=ERR_EMPTY_ARRAY msg="Array element count must be >= 1"
+[PASS] Payload length mismatch -> status=ERR_INVALID_LENGTH msg="Payload size mismatch: got 40, expected 68"
+[PASS] Unreachable port -> wsaErr=10061 (No connection could be made because the target machine actively refused it.)
+Error tests passed: 6/6

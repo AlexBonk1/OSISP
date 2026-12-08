@@ -1,0 +1,3 @@
+=== Protected Process Access Handling Test ===
+[PROTECTED] PID=0 ([System Process]) -> OpenProcess() failed: code=87 (The parameter is incorrect.)
+Protected test result: total=5 accessible=4 denied/protected=1 (handled gracefully without crashes)

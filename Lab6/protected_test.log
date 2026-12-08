@@ -1,0 +1,2 @@
+[13:11:53.780] SNAPSHOT_ENUM status=OK total=5 accessible=4 denied=1 timeMs=0.528800
+[13:11:53.819] OPEN_PROCESS pid=0 exe=[System Process] status=ERROR err=87

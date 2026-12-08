@@ -1,0 +1,12 @@
+[13:11:24.230] WATCH_START pid=2320 intervalMs=250 samples=10
+[13:11:24.230] WATCH_SAMPLE pid=2320 sample=1 threads=5 wsMB=20.109375 cpuMs=46.875000 queryMs=0.530100
+[13:11:24.488] WATCH_SAMPLE pid=2320 sample=2 threads=5 wsMB=20.109375 cpuMs=46.875000 queryMs=0.745600
+[13:11:24.754] WATCH_SAMPLE pid=2320 sample=3 threads=5 wsMB=20.109375 cpuMs=46.875000 queryMs=0.705500
+[13:11:25.007] WATCH_SAMPLE pid=2320 sample=4 threads=5 wsMB=20.109375 cpuMs=93.750000 queryMs=0.801600
+[13:11:25.274] WATCH_SAMPLE pid=2320 sample=5 threads=5 wsMB=20.109375 cpuMs=187.500000 queryMs=0.728100
+[13:11:25.526] WATCH_SAMPLE pid=2320 sample=6 threads=5 wsMB=20.109375 cpuMs=281.250000 queryMs=0.985500
+[13:11:25.790] WATCH_SAMPLE pid=2320 sample=7 threads=5 wsMB=20.109375 cpuMs=359.375000 queryMs=0.531400
+[13:11:26.041] WATCH_SAMPLE pid=2320 sample=8 threads=5 wsMB=20.109375 cpuMs=453.125000 queryMs=0.601700
+[13:11:26.293] WATCH_SAMPLE pid=2320 sample=9 threads=5 wsMB=20.109375 cpuMs=546.875000 queryMs=0.601800
+[13:11:26.544] WATCH_SAMPLE pid=2320 sample=10 threads=5 wsMB=20.109375 cpuMs=546.875000 queryMs=0.752400
+[13:11:26.544] WATCH_END pid=2320 collected=10 exited=NO

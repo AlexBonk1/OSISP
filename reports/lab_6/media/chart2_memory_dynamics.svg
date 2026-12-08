@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="430" viewBox="0 0 760 430">
+<style>
+  text { font-family: "Times New Roman", serif; fill: #1a1a1a; }
+  .title { font-size: 15px; font-weight: bold; }
+  .axis { font-size: 13px; }
+  .tick { font-size: 12px; }
+  .val { font-size: 12px; font-weight: bold; }
+  .leg { font-size: 12px; }
+</style>
+<rect width="760" height="430" fill="#ffffff"/>
+<text x="380.0" y="28" text-anchor="middle" class="title">Динамика рабочего набора памяти (Working Set) при разных нагрузках (SEED = 8178)</text>
+<line x1="75" y1="348.0" x2="730" y2="348.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="65" y="352.0" text-anchor="end" class="tick">0</text>
+<line x1="75" y1="288.8" x2="730" y2="288.8" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="65" y="292.8" text-anchor="end" class="tick">46</text>
+<line x1="75" y1="229.6" x2="730" y2="229.6" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="65" y="233.6" text-anchor="end" class="tick">93</text>
+<line x1="75" y1="170.4" x2="730" y2="170.4" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="65" y="174.4" text-anchor="end" class="tick">139</text>
+<line x1="75" y1="111.2" x2="730" y2="111.2" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="65" y="115.2" text-anchor="end" class="tick">185</text>
+<line x1="75" y1="52.0" x2="730" y2="52.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="65" y="56.0" text-anchor="end" class="tick">232</text>
+<line x1="75.0" y1="52" x2="75.0" y2="348" stroke="#efefef"/>
+<text x="75.0" y="367" text-anchor="middle" class="tick">1</text>
+<line x1="147.8" y1="52" x2="147.8" y2="348" stroke="#efefef"/>
+<text x="147.8" y="367" text-anchor="middle" class="tick">2</text>
+<line x1="220.6" y1="52" x2="220.6" y2="348" stroke="#efefef"/>
+<text x="220.6" y="367" text-anchor="middle" class="tick">3</text>
+<line x1="293.3" y1="52" x2="293.3" y2="348" stroke="#efefef"/>
+<text x="293.3" y="367" text-anchor="middle" class="tick">4</text>
+<line x1="366.1" y1="52" x2="366.1" y2="348" stroke="#efefef"/>
+<text x="366.1" y="367" text-anchor="middle" class="tick">5</text>
+<line x1="438.9" y1="52" x2="438.9" y2="348" stroke="#efefef"/>
+<text x="438.9" y="367" text-anchor="middle" class="tick">6</text>
+<line x1="511.7" y1="52" x2="511.7" y2="348" stroke="#efefef"/>
+<text x="511.7" y="367" text-anchor="middle" class="tick">7</text>
+<line x1="584.4" y1="52" x2="584.4" y2="348" stroke="#efefef"/>
+<text x="584.4" y="367" text-anchor="middle" class="tick">8</text>
+<line x1="657.2" y1="52" x2="657.2" y2="348" stroke="#efefef"/>
+<text x="657.2" y="367" text-anchor="middle" class="tick">9</text>
+<line x1="730.0" y1="52" x2="730.0" y2="348" stroke="#efefef"/>
+<text x="730.0" y="367" text-anchor="middle" class="tick">10</text>
+<line x1="75" y1="52" x2="75" y2="348" stroke="#333" stroke-width="1.3"/>
+<line x1="75" y1="348" x2="730" y2="348" stroke="#333" stroke-width="1.3"/>
+<text x="402.5" y="394" text-anchor="middle" class="axis">Номер отсчёта (интервал 250 мс)</text>
+<text x="22" y="200.0" text-anchor="middle" class="axis" transform="rotate(-90 22 200.0)">Объём Working Set, МБ</text>
+<polyline fill="none" stroke="#4C72B0" stroke-width="2.4" points="75.0,322.3 147.8,322.3 220.6,322.3 293.3,322.3 366.1,322.3 438.9,322.3 511.7,322.3 584.4,322.3 657.2,322.3 730.0,322.3"/>
+<circle cx="75.0" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="147.8" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="220.6" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="293.3" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="366.1" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="438.9" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="511.7" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="584.4" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="657.2" cy="322.3" r="4" fill="#4C72B0"/>
+<circle cx="730.0" cy="322.3" r="4" fill="#4C72B0"/>
+<polyline fill="none" stroke="#55A868" stroke-width="2.4" points="75.0,260.9 147.8,260.9 220.6,260.9 293.3,260.9 366.1,260.9 438.9,260.9 511.7,260.9 584.4,260.9 657.2,260.9 730.0,260.9"/>
+<circle cx="75.0" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="147.8" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="220.6" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="293.3" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="366.1" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="438.9" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="511.7" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="584.4" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="657.2" cy="260.9" r="4" fill="#55A868"/>
+<circle cx="730.0" cy="260.9" r="4" fill="#55A868"/>
+<polyline fill="none" stroke="#C44E52" stroke-width="2.4" points="75.0,97.2 147.8,97.2 220.6,97.2 293.3,97.2 366.1,97.2 438.9,97.2 511.7,97.2 584.4,97.2 657.2,97.2 730.0,97.2"/>
+<circle cx="75.0" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="147.8" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="220.6" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="293.3" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="366.1" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="438.9" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="511.7" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="584.4" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="657.2" cy="97.2" r="4" fill="#C44E52"/>
+<circle cx="730.0" cy="97.2" r="4" fill="#C44E52"/>
+<line x1="65" y1="411" x2="85" y2="411" stroke="#4C72B0" stroke-width="2.5"/>
+<circle cx="75" cy="411" r="3.5" fill="#4C72B0"/>
+<text x="91" y="416" class="leg">Малая нагрузка (1 поток, ~16 МБ)</text>
+<line x1="290" y1="411" x2="310" y2="411" stroke="#55A868" stroke-width="2.5"/>
+<circle cx="300" cy="411" r="3.5" fill="#55A868"/>
+<text x="316" y="416" class="leg">Средняя нагрузка (3 потока, ~64 МБ)</text>
+<line x1="515" y1="411" x2="535" y2="411" stroke="#C44E52" stroke-width="2.5"/>
+<circle cx="525" cy="411" r="3.5" fill="#C44E52"/>
+<text x="541" y="416" class="leg">Повышенная нагрузка (6 потоков, ~192 МБ)</text>
+</svg>

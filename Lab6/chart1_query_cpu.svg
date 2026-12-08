@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="410" viewBox="0 0 820 410">
+<style>
+  text { font-family: "Times New Roman", serif; fill: #1a1a1a; }
+  .title { font-size: 15px; font-weight: bold; }
+  .axis { font-size: 13px; }
+  .tick { font-size: 12px; }
+  .val { font-size: 12px; font-weight: bold; }
+  .leg { font-size: 12px; }
+</style>
+<rect width="820" height="410" fill="#ffffff"/>
+<text x="226.5" y="39" text-anchor="middle" class="title">Время одного замера процесса</text>
+<line x1="74" y1="340.0" x2="379" y2="340.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="66" y="344.0" text-anchor="end" class="tick">0.00</text>
+<line x1="74" y1="283.0" x2="379" y2="283.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="66" y="287.0" text-anchor="end" class="tick">0.21</text>
+<line x1="74" y1="226.0" x2="379" y2="226.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="66" y="230.0" text-anchor="end" class="tick">0.41</text>
+<line x1="74" y1="169.0" x2="379" y2="169.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="66" y="173.0" text-anchor="end" class="tick">0.62</text>
+<line x1="74" y1="112.0" x2="379" y2="112.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="66" y="116.0" text-anchor="end" class="tick">0.82</text>
+<line x1="74" y1="55.0" x2="379" y2="55.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="66" y="59.0" text-anchor="end" class="tick">1.03</text>
+<line x1="74" y1="55" x2="74" y2="340" stroke="#333" stroke-width="1.3"/>
+<line x1="74" y1="340" x2="379" y2="340" stroke="#333" stroke-width="1.3"/>
+<text x="226.5" y="386" text-anchor="middle" class="axis">Уровень нагрузки тестового процесса</text>
+<text x="24" y="197.5" text-anchor="middle" class="axis" transform="rotate(-90 24 197.5)">Среднее время опроса, мс</text>
+<rect x="93.8" y="140.2" width="62" height="199.8" fill="#4C72B0"/>
+<text x="124.8" y="133.2" text-anchor="middle" class="val">0.72</text>
+<text x="124.8" y="360" text-anchor="middle" class="tick">Малая</text>
+<rect x="195.5" y="106.4" width="62" height="233.6" fill="#55A868"/>
+<text x="226.5" y="99.4" text-anchor="middle" class="val">0.84</text>
+<text x="226.5" y="360" text-anchor="middle" class="tick">Средняя</text>
+<rect x="297.2" y="123.4" width="62" height="216.6" fill="#C44E52"/>
+<text x="328.2" y="116.4" text-anchor="middle" class="val">0.78</text>
+<text x="328.2" y="360" text-anchor="middle" class="tick">Повышенная</text>
+<text x="638.5" y="39" text-anchor="middle" class="title">Процессорное время за наблюдение</text>
+<line x1="486" y1="340.0" x2="791" y2="340.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="478" y="344.0" text-anchor="end" class="tick">0</text>
+<line x1="486" y1="283.0" x2="791" y2="283.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="478" y="287.0" text-anchor="end" class="tick">3359</text>
+<line x1="486" y1="226.0" x2="791" y2="226.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="478" y="230.0" text-anchor="end" class="tick">6718</text>
+<line x1="486" y1="169.0" x2="791" y2="169.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="478" y="173.0" text-anchor="end" class="tick">10076</text>
+<line x1="486" y1="112.0" x2="791" y2="112.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="478" y="116.0" text-anchor="end" class="tick">13435</text>
+<line x1="486" y1="55.0" x2="791" y2="55.0" stroke="#d9d9d9" stroke-dasharray="4,3"/>
+<text x="478" y="59.0" text-anchor="end" class="tick">16794</text>
+<line x1="486" y1="55" x2="486" y2="340" stroke="#333" stroke-width="1.3"/>
+<line x1="486" y1="340" x2="791" y2="340" stroke="#333" stroke-width="1.3"/>
+<text x="638.5" y="386" text-anchor="middle" class="axis">Уровень нагрузки тестового процесса</text>
+<text x="436" y="197.5" text-anchor="middle" class="axis" transform="rotate(-90 436 197.5)">Прирост CPU-времени, мс</text>
+<rect x="505.8" y="332.8" width="62" height="7.2" fill="#4C72B0"/>
+<text x="536.8" y="325.8" text-anchor="middle" class="val">422</text>
+<text x="536.8" y="360" text-anchor="middle" class="tick">Малая</text>
+<rect x="607.5" y="271.4" width="62" height="68.6" fill="#DD8452"/>
+<text x="638.5" y="264.4" text-anchor="middle" class="val">4042</text>
+<text x="638.5" y="360" text-anchor="middle" class="tick">Средняя</text>
+<rect x="709.2" y="106.4" width="62" height="233.6" fill="#C44E52"/>
+<text x="740.2" y="99.4" text-anchor="middle" class="val">13766</text>
+<text x="740.2" y="360" text-anchor="middle" class="tick">Повышенная</text>
+</svg>
